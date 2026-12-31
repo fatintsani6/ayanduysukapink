@@ -53,11 +53,10 @@ const CONFIG = {
   tierOrder: ['minimal', 'low', 'medium', 'high'],
 
   // Countdown target. Leave exactDate as null to always count down to
-  // "one year from today" (a rolling next-birthday, no editing needed
-  // ever again). Set a real date to target a specific one instead, e.g.
+  // one year from today. Set a real date to target a specific moment, e.g.
   //   exactDate: new Date(2027, 2, 14)   // March 14, 2027 — months are 0-indexed
   countdown: {
-    exactDate: null,
+    exactDate: new Date(2027, 0, 1, 0, 0, 0),
   },
 
   // Background soundtrack behavior. `autoStart: true` means the track
@@ -91,7 +90,7 @@ const CONFIG = {
   // the ambient field's own tiering instead of a second, disconnected
   // scheme.
   flowerReveal: {
-    text:            'For Someone Special…',
+    text:            'Happy New Year, Nduy…',
     // The backdrop now stays dark through most of the fall — flowers
     // spend their first ~half doing the actual "cover the screen and
     // drift" moment before the homepage starts showing through, and

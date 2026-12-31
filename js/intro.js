@@ -5,7 +5,7 @@
      → music starts → a full screen of large flowers, spawned once,
      falls slowly with natural easing and wind drift, while the
      homepage progressively shows through underneath → a soft glow
-     → "For Someone Special…" fades in → the last flowers drift off
+     → "Happy New Year, Nduy…" fades in → the last flowers drift off
      → done.
 
    No animation library is required for any of this — the gate, the
@@ -100,7 +100,7 @@ function runIntro(){
   const HOME_MS       = FR.homeRevealMs      ?? 4200;
   const CAPTION_MS    = FR.captionDelayMs    ?? 2600;
   const MAX_MS        = FR.maxDurationMs     ?? 8200;
-  const REVEAL_COPY   = FR.text || 'For Someone Special\u2026';
+  const REVEAL_COPY   = FR.text || 'Happy New Year, Nduy\u2026';
   if (revealText) revealText.textContent = REVEAL_COPY;
   overlay.style.setProperty('--home-reveal-ms', HOME_MS + 'ms');
 
